@@ -1011,3 +1011,67 @@ groups:
     agency: WM Entertainment
     color: "#00B4D8"
     type: boy_group
+
+  # === 2026-12-01 월간 자동 확장 (2세대 레전드 누락분 + 2026 신인) ===
+  sf9:
+    nameEn: SF9
+    nameKr: 에스에프나인
+    query: SF9
+    debutYear: 2016
+    agency: FNC Entertainment
+    color: "#2E86AB"
+    type: boy_group
+
+  "2pm":
+    nameEn: 2PM
+    nameKr: 투피엠
+    query: 2PM
+    debutYear: 2008
+    agency: JYP
+    color: "#8E1600"
+    type: boy_group
+
+  wjsn:
+    nameEn: WJSN
+    nameKr: 우주소녀
+    query: WJSN
+    debutYear: 2016
+    agency: Starship
+    color: "#9381FF"
+    type: girl_group
+
+  csr:
+    nameEn: CSR
+    nameKr: 첫사랑
+    query: CSR
+    debutYear: 2022
+    agency: A2Z Entertainment
+    color: "#FF8FA3"
+    type: girl_group
+
+  ourbirthday:
+    nameEn: OURBIRTHDAY
+    nameKr: 아워버스데이
+    query: OURBIRTHDAY
+    debutYear: 2026
+    agency: INNIT Entertainment
+    color: "#FFC857"
+    type: girl_group
+
+  keyvitup:
+    nameEn: KEYVITUP
+    nameKr: 키비틉
+    query: KEYVITUP
+    debutYear: 2026
+    agency: iNKODE
+    color: "#5C6BC0"
+    type: boy_group
+
+  alpha_drive_one:
+    nameEn: ALPHA DRIVE ONE
+    nameKr: 알파드라이브원
+    query: ALPHA DRIVE ONE
+    debutYear: 2026
+    agency: WAKEONE
+    color: "#118AB2"
+    type: boy_group
